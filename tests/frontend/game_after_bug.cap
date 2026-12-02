@@ -1,0 +1,15 @@
+# GAME after BUG: the car tracer was not installed in time
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: bug_car_tracer.cap
+000 4c90b077 poll
+001 4c90b077 poll
+002 498ad6a0 poll
+003 6a1ed776 poll
+004 44915f16 poll
+005 44915f16 poll
+006 6a1ed776 end: keys used up (poll)
+block 6da5ea05

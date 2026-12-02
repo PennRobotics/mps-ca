@@ -1,0 +1,26 @@
+# GAME after CHASE: the suspect was followed to a building (30 idle polls before each key)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter
+# seed: 15152
+# state: 0
+# env: chase_follow_home.cap
+000 c93a0f33 poll
+001 8c19f882 poll
+002 8c19f882 poll
+003 448fdf69 poll
+004 b275e4ff poll
+005 9f74d1e0 poll
+006 35c02e25 poll
+007 e8b3acd4 poll
+008 ba9af5e2 poll
+009 f3fb6a81 poll
+010 0729f9bd poll
+011 0c8c50df poll
+012 bccc0979 poll
+013 89548229 poll
+014 bffb21d5 poll
+015 05f9045b poll
+016 97905639 poll
+017 97905639 end: exit 0
+block 8f0e0e3f

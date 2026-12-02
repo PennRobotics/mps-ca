@@ -1,0 +1,73 @@
+# TAC in combat practice with a game controller's buttons for the keys they type (the port's): X fire, the triggers a grenade near (L2), L1 a trap, R1 the traps go off, Select the next grenade, the left stick's button sneaks, Start pauses
+# The original's screens from tac_practice.cap, with a game controller's buttons for
+# keys (tests/port/from_keys.py): pad-north for space, pad-l2 for f5, pad-l1 for f9, pad-r1 for f8, pad-back for f10, pad-start for alt-p, pad-l3 for 5.
+# Recorded from the original TAC.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: down,enter,down,enter,down,enter,right,enter,right,enter,esc,enter,8,8,8,8,4,4,4,enter,f1,f2,f3,6,6,6,6,6,6,6,enter,f2,f3,2,2,2,2,enter,f2,f3,enter,pad-l3,4,4,4,pad-l3,pad-north,pad-north,pad-back,pad-l2,f6,8,8,pad-l1,enter,pad-r1,d,f,s,pad-start,pad-north,up,up,left,right,home,pgdn,pad-north,9,9,9
+# seed: 15152
+# state: 13
+# sound: A
+# env: ../frontend/practice_tac.cap
+000 aad15bb7 read
+001 ea53d190 read
+002 705f14c6 read
+003 2adffbe8 read
+004 4c414d1a read
+005 168a0b6a read
+006 5c1c3c3a read
+007 f80d63a9 read
+008 59245183 read
+009 59245183 read
+010 f80d63a9 read
+011 bbf9db4b poll
+012 6271847b poll
+013 4c97d961 poll
+014 77d64268 poll
+015 9c1a0480 poll
+016 f2249035 poll
+017 bce2d84a poll
+018 48c8f03e poll
+019 fbbf6365 poll
+020 0e4141e5 poll
+021 f636bb5a poll
+022 22a45b5b poll
+023 af948d2c poll
+024 cdedcccf poll
+025 54e53273 poll
+026 a81dee86 poll
+027 e6df8898 poll
+028 29fc5d95 poll
+029 8fe812ee poll
+030 7ea43a3a poll
+031 45f79e4d poll
+032 ff9eb9d5 poll
+033 58f6bd35 poll
+034 ccf41b0d poll
+035 2d787e5b poll
+036 3f46a751 poll
+037 959604d6 poll
+038 d2f637b6 poll
+039 4879878e poll
+040 47c7f6a1 poll
+041 6bf02c12 poll
+042 dd8315de poll
+043 d1b366df poll
+044 36d29366 poll
+045 888be06f poll
+046 c1049dbd poll
+047 57f33648 poll
+048 9565dc67 poll
+049 be46fc01 poll
+050 ab319422 poll
+051 7adf6fa1 poll
+052 4a832d17 poll
+053 9682af8e poll
+054 b13c8b89 poll
+055 c8ae55ea poll
+056 88bff0a1 poll
+057 f263ac27 poll
+058 af08a6e7 poll
+059 d1682fea poll
+060 d1682fea end: exit 1
+block 4ef85e64
+sound 00000000

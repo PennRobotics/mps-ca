@@ -1,0 +1,21 @@
+# BUG from GAME: a car tracer (half the time); the time runs out (the player is slow: --polls 300)
+# Recorded from the original BUG.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: right,enter,x,x,x,x,x,x,x,x,enter,enter
+# seed: 15152
+# state: 12
+# env: game_watch_trace.cap
+# polls: 300
+000 e1fbe671 poll
+001 66b94354 poll
+002 96451813 poll
+003 1ade1b15 poll
+004 c739743a poll
+005 fb7d00d5 poll
+006 41d94c06 poll
+007 e7108d36 poll
+008 e7108d36 poll
+009 e7108d36 poll
+010 e7108d36 poll
+011 e1444a3e end: exit 1
+block 27e0fd13

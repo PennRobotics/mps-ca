@@ -1,0 +1,70 @@
+# CODE: a message from GAME (level 1): wrong guess, F10, F1 hint, pause, sound off/on, Alt-Q No, decoded
+# Recorded from the original CODE.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: a,e,1,f10,f1,alt-p,space,alt-s,alt-s,alt-q,enter,b,1,w,o,t,e,o,t,y,a,c,l,e,i,p,r,z,s,j,n,g,u,r,p,n,d,k,h,h,f,d,y,f,m,m,c,l,g,a,b,u,v,x,j,q,q,enter,enter
+# seed: 15152
+# state: 2
+# sound: A
+# env: game_coded_message.cap
+# kbhit: 2
+000 ac99bd06 kbhit
+001 fce3326e kbhit
+002 21929920 kbhit
+003 ebd19ccd kbhit
+004 db15f5bb kbhit
+005 47fff3b7 kbhit
+006 de202160 read
+007 f8d0378b kbhit
+008 81528ac1 kbhit
+009 f6f1e9a8 kbhit
+010 8652794e poll
+011 f172c0d2 kbhit
+012 ebeca8f2 kbhit
+013 a1e32e9c kbhit
+014 0d2d80b6 kbhit
+015 4ab4331d kbhit
+016 20d1d8da kbhit
+017 e222d102 kbhit
+018 a82d576c kbhit
+019 d9781960 kbhit
+020 eae0be36 kbhit
+021 2f697b43 kbhit
+022 35f71363 kbhit
+023 7736b9d2 kbhit
+024 dbf817f8 kbhit
+025 8c3e1887 kbhit
+026 60b48532 kbhit
+027 7a2aed12 kbhit
+028 30256b7c kbhit
+029 41cad98f kbhit
+030 72527ed9 kbhit
+031 673cb984 kbhit
+032 e5e2a092 kbhit
+033 6929cf17 kbhit
+034 10ab725d kbhit
+035 5dfc5af9 kbhit
+036 d4142493 kbhit
+037 6c51ce9e kbhit
+038 4567fdc6 kbhit
+039 9ae3d98e kbhit
+040 dceae360 kbhit
+041 974bce16 kbhit
+042 1595d700 kbhit
+043 8818f1f2 kbhit
+044 f19a4cb8 kbhit
+045 0acd627b kbhit
+046 1e7f5d24 kbhit
+047 069fcbb3 kbhit
+048 b9b00f8f kbhit
+049 08cf1508 poll
+050 08cf1508 poll
+051 08cf1508 poll
+052 08cf1508 poll
+053 08cf1508 poll
+054 08cf1508 poll
+055 08cf1508 poll
+056 08cf1508 poll
+057 08cf1508 poll
+058 08cf1508 end: exit 1
+block 0eb72263
+sound 4a792ecd

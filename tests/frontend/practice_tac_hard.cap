@@ -1,0 +1,16 @@
+# Combat practice at difficulty 3 (Global Crisis): the block TAC.EXE gets
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,down,down,enter,down,down,down,enter,enter
+# seed: 4242
+000 a0415af5 poll
+001 7b5484cb poll
+002 65f8cdf1 poll
+003 0df11f97 poll
+004 e4f6ebb1 poll
+005 76a8452b poll
+006 16167cf9 poll
+007 2cf39448 poll
+008 e2bf6ee4 poll
+009 8d671372 end: exit 1
+block be9f01b7

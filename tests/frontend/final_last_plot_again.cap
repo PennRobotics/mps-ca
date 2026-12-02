@@ -1,0 +1,68 @@
+# FINAL after a case of the mission set's last plot, the crime prevented (block changed: the third plot, the first two done, every activity report intercepted): the next case is the same plot again - the set ends only when its last plot succeeds or its MasterMind is caught (FUN_0906)
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 9
+# env: game_sleep_through.cap +40e=0002 +402=0003 +2418=0001 +2426=0001 +2434=0001 +2442=0001 +2450=0001 +245e=0001 +246c=0001 +247a=0001 +2488=0001 +2496=0001 +24a4=0001 +24b2=0001 +24c0=0001 +24ce=0001 +24dc=0001 +24ea=0001 +24f8=0001 +2506=0001 +2514=0001 +2522=0001 +2530=0001 +253e=0001 +254c=0001 +255a=0001 +2568=0001
+# reads: CRIME12.DTA 3026eb29
+000 de0f63a4 poll
+001 dd568203 poll
+002 37f73bf7 poll
+003 e04b90b9 poll
+004 f92389c6 poll
+005 4a479d37 poll
+006 1d0d9cfd poll
+007 1ac6d84d poll
+008 796b69e2 poll
+009 077363a8 poll
+010 9e5b55e2 poll
+011 75fe0b3d poll
+012 da6cc403 poll
+013 bb7a7ef9 poll
+014 77ad2b0a poll
+015 311665dd poll
+016 38584913 poll
+017 9576d822 poll
+018 31a34f67 poll
+019 31a34f67 poll
+020 44f48b5b poll
+021 268c812a poll
+022 31a34f67 poll
+023 94cc55d1 poll
+024 380febcc poll
+025 dfc28b66 poll
+026 39442d9b poll
+027 d8e38e32 poll
+028 db6ca796 poll
+029 f03b4146 poll
+030 5a26a0fa poll
+031 217b8182 poll
+032 6c6d5318 poll
+033 561ccd06 poll
+034 4be434b4 poll
+035 096f947c poll
+036 7dbc15ce poll
+037 7dbc15ce poll
+038 75d84b0a poll
+039 97c02925 poll
+040 9b447294 poll
+041 da4af5f4 poll
+042 d0de6e27 poll
+043 4a41e111 poll
+044 a5970ddd poll
+045 a5970ddd poll
+046 4c50d980 poll
+047 3d716d69 poll
+048 3d716d69 poll
+049 a8f14dee poll
+050 c28c3cde poll
+051 de0f63a4 poll
+052 b8c66462 poll
+053 4457af14 poll
+054 08d10c2e poll
+055 787b21e2 poll
+056 30438124 poll
+057 34841f69 poll
+058 34841f69 end: exit 1
+block b4654c2e

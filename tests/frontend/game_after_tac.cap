@@ -1,0 +1,12 @@
+# GAME after TAC: back from the building (the computer's findings)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: tac_break_in.cap
+000 6a1e868b poll
+001 edf73766 poll
+002 97905639 poll
+003 97905639 end: exit 0
+block 11d57442

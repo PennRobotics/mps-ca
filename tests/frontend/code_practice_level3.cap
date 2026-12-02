@@ -1,0 +1,15 @@
+# CODE practice, level 3: no blanks; Alt-Q Yes quits the game
+# Recorded from the original CODE.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: t,e,alt-q,down,enter
+# seed: 15152
+# state: 15
+# env: practice_code_level3.cap
+# kbhit: 3
+000 ed458497 kbhit
+001 6c43ae29 kbhit
+002 1017ea53 kbhit
+003 8a831303 poll
+004 95cdd45b poll
+005 d8c85885 end: exit 130
+block 7392993c

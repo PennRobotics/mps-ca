@@ -1,0 +1,29 @@
+# New character, tutorial case (Local Disturbance), first briefing to GAME.EXE
+# Captured from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,enter,enter,M,a,x,enter,enter,enter,enter,enter,down,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+000 a0415af5 poll
+001 7b5484cb poll
+002 07778569 poll
+003 ec7e6c70 poll
+004 86d71d86 poll
+005 afdf9524 poll
+006 c1ab9fcb poll
+007 dbd7f838 poll
+008 c34fa18d poll
+009 8253fae1 poll
+010 5c945175 poll
+011 cde772a7 poll
+012 8f986eb2 poll
+013 de0f63a4 poll
+014 eaf5a8cb poll
+015 b3bb5a0a poll
+016 6b4bda47 poll
+017 451bd363 poll
+018 f651af9c poll
+019 894f9495 poll
+020 30438124 poll
+021 f4cbaa35 poll
+022 f4cbaa35 end: exit 1
+block 111c9ee5

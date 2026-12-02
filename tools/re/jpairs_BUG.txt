@@ -1,0 +1,128 @@
+FUN_10e8_020e:FUN_10f7_0337
+FUN_10e8_029c:FUN_10f7_3cdd
+FUN_10e8_15ff:FUN_10f7_3c87
+FUN_10e8_1882:FUN_10f7_3fa6
+FUN_10e8_2175:FUN_10f7_4899
+FUN_10e8_22e0:FUN_10f7_4a04
+FUN_10e8_25ce:FUN_10f7_4cf2
+FUN_10e8_272b:FUN_10f7_4e4f
+FUN_10e8_27cc:FUN_10f7_4ef0
+FUN_10e8_282e:FUN_10f7_4f52
+FUN_10e8_2911:FUN_10f7_5035
+FUN_10e8_2c6f:FUN_10f7_5393
+FUN_10e8_2d22:FUN_10f7_5446
+FUN_10e8_2def:FUN_10f7_5513
+FUN_10e8_2e58:FUN_10f7_557c
+FUN_10e8_2e8f:FUN_10f7_55b3
+FUN_10e8_2f44:FUN_10f7_5668
+FUN_10e8_2fc9:FUN_10f7_56ed
+FUN_10e8_2fe9:FUN_10f7_570d
+FUN_10e8_31b8:FUN_10f7_58dc
+FUN_10e8_37fd:FUN_10f7_5f21
+FUN_10e8_3b43:FUN_10f7_7b99
+FUN_10e8_3c2f:FUN_10f7_7c85
+FUN_10e8_3fc8:FUN_10f7_801e
+FUN_10e8_4134:FUN_10f7_81a6
+FUN_10e8_429d:FUN_10f7_830f
+FUN_10e8_471a:FUN_10f7_0470
+FUN_10e8_4805:FUN_10f7_055b
+FUN_10e8_495d:FUN_10f7_06b3
+FUN_10e8_49b9:FUN_10f7_070f
+FUN_10e8_4b50:FUN_10f7_08a6
+FUN_10e8_4b98:FUN_10f7_08ee
+FUN_10e8_4ee2:FUN_10f7_0c38
+FUN_10e8_5029:FUN_10f7_0d7f
+FUN_10e8_5171:FUN_10f7_0ec7
+FUN_10e8_51b6:FUN_10f7_0f0c
+FUN_10e8_5227:FUN_10f7_0f7d
+FUN_10e8_5262:FUN_10f7_0fb8
+FUN_10e8_5371:FUN_10f7_10c7
+FUN_10e8_5727:FUN_10f7_147d
+FUN_10e8_6132:FUN_10f7_cf2e
+FUN_10e8_618a:FUN_10f7_cf86
+FUN_10e8_62f6:FUN_10f7_d0f2
+FUN_10e8_657c:FUN_10f7_d378
+FUN_10e8_6e7e:FUN_10f7_d39a
+FUN_10e8_6e9e:FUN_10f7_d3ba
+FUN_10e8_6ebf:FUN_10f7_d3db
+FUN_10e8_6ee8:FUN_10f7_d404
+FUN_10e8_6f5a:FUN_10f7_d476
+FUN_10e8_6fcf:FUN_10f7_d4eb
+FUN_10e8_6fe8:FUN_10f7_d504
+FUN_10e8_7006:FUN_10f7_d522
+FUN_10e8_7090:FUN_10f7_d5ac
+FUN_10e8_71e4:FUN_10f7_d700
+FUN_10e8_7224:FUN_10f7_d740
+FUN_10e8_7362:FUN_10f7_d87e
+FUN_10e8_73ec:FUN_10f7_d908
+FUN_10e8_740e:FUN_10f7_d92a
+FUN_10e8_7494:FUN_10f7_d9b0
+FUN_10e8_7554:FUN_10f7_da70
+FUN_10e8_770a:FUN_10f7_dc26
+FUN_10e8_7766:FUN_10f7_dc82
+FUN_10e8_7793:FUN_10f7_dcaf
+FUN_10e8_77a2:FUN_10f7_dcbe
+FUN_10e8_77b6:FUN_10f7_dcd2
+FUN_10e8_77f2:FUN_10f7_dd0e
+FUN_10e8_7a10:FUN_10f7_df2c
+FUN_10e8_7a3b:FUN_10f7_df57
+FUN_10e8_7afa:FUN_10f7_e016
+FUN_10e8_7be6:FUN_10f7_e102
+FUN_10e8_7c0e:FUN_10f7_e12a
+FUN_10e8_7cec:FUN_10f7_e208
+FUN_10e8_7d86:FUN_10f7_e2a2
+FUN_10e8_7e7e:FUN_10f7_e39a
+FUN_10e8_7eec:FUN_10f7_e408
+FUN_10e8_8708:FUN_10f7_ec24
+FUN_10e8_87ae:FUN_10f7_ecca
+FUN_10e8_87ce:FUN_10f7_ed64
+FUN_10e8_8961:FUN_10f7_eef7
+FUN_10e8_8a50:FUN_10f7_efe6
+FUN_10e8_8af6:FUN_10f7_f08c
+FUN_10e8_8e08:FUN_10f7_f39e
+FUN_10e8_8e7a:FUN_10f7_f410
+FUN_10e8_8ea6:FUN_10f7_f43c
+FUN_10e8_8f7c:FUN_10f7_f512
+FUN_10e8_8ff6:FUN_10f7_f58c
+FUN_10e8_90f2:FUN_10f7_f748
+FUN_10e8_9158:FUN_10f7_f7ae
+FUN_10e8_9458:FUN_10f7_faae
+FUN_10e8_9614:FUN_10f7_fc92
+FUN_10e8_9622:FUN_10f7_fd12
+FUN_10e8_973c:FUN_10f7_fe3a
+FUN_10e8_4a1e:FUN_10f7_0774
+1882-2175:3fa6   # the clue function with its tail
+# twins of the callees of the twins above (tools/re/jpairs_close.py: shapes 90% alike or more)
+FUN_10e8_3b26:FUN_10f7_7b7c   # via FUN_10e8_3fc8; 14/14 instructions, shapes 100% alike
+FUN_10e8_406d:FUN_10f7_80df   # via FUN_10e8_3fc8; 36/36 instructions, shapes 100% alike
+FUN_10e8_48e9:FUN_10f7_063f   # via FUN_10e8_1882; 49/49 instructions, shapes 100% alike
+FUN_10e8_4a9d:FUN_10f7_07f3   # via FUN_10e8_4a1e; 68/68 instructions, shapes 100% alike
+FUN_10e8_58b2:FUN_10f7_c6ae   # via FUN_10e8_15ff; 422/422 instructions, shapes 100% alike
+FUN_10e8_5d81:FUN_10f7_cb7d   # via FUN_10e8_58b2; 338/338 instructions, shapes 100% alike
+FUN_10e8_62a4:FUN_10f7_d0a0   # via FUN_10e8_58b2; 34/34 instructions, shapes 100% alike
+FUN_10e8_6483:FUN_10f7_d27f   # via FUN_10e8_58b2; 47/47 instructions, shapes 100% alike
+FUN_10e8_6500:FUN_10f7_d2fc   # via FUN_10e8_6483; 48/48 instructions, shapes 100% alike
+FUN_10e8_6d48:FUN_10f7_b27e   # via FUN_10e8_58b2; 122/122 instructions, shapes 100% alike
+FUN_10e8_77dc:FUN_10f7_dcf8   # via FUN_10e8_7eec; 100/100 instructions, shapes 100% alike
+FUN_10e8_7acc:FUN_10f7_dfe8   # via FUN_10e8_9622; 21/21 instructions, shapes 100% alike
+FUN_10e8_7c2c:FUN_10f7_e148   # via FUN_10e8_7eec; 76/76 instructions, shapes 100% alike
+FUN_10e8_7d1a:FUN_10f7_e236   # via FUN_10e8_8742; 42/42 instructions, shapes 100% alike
+FUN_10e8_827c:FUN_10f7_e798   # via FUN_10e8_7eec; 88/88 instructions, shapes 100% alike
+FUN_10e8_836a:FUN_10f7_e886   # via FUN_10e8_7eec; 146/146 instructions, shapes 100% alike
+FUN_10e8_84fc:FUN_10f7_ea18   # via FUN_10e8_7eec; 129/129 instructions, shapes 100% alike
+FUN_10e8_863a:FUN_10f7_eb56   # via FUN_10e8_84fc; 15/15 instructions, shapes 100% alike
+FUN_10e8_865e:FUN_10f7_eb7a   # via FUN_10e8_7eec; 24/24 instructions, shapes 100% alike
+FUN_10e8_8696:FUN_10f7_ebb2   # via FUN_10e8_865e; 15/15 instructions, shapes 100% alike
+FUN_10e8_86b8:FUN_10f7_ebd4   # via FUN_10e8_7eec; 21/21 instructions, shapes 100% alike
+FUN_10e8_86ea:FUN_10f7_ec06   # via FUN_10e8_84fc; 10/10 instructions, shapes 100% alike
+FUN_10e8_8742:FUN_10f7_ec5e   # via FUN_10e8_7eec; 46/46 instructions, shapes 100% alike
+FUN_10e8_8972:FUN_10f7_ef08   # via FUN_10e8_7c2c; 98/98 instructions, shapes 100% alike
+FUN_10e8_8b9c:FUN_10f7_f132   # via FUN_10e8_7d1a; 33/33 instructions, shapes 100% alike
+FUN_10e8_8be5:FUN_10f7_f17b   # via FUN_10e8_8b9c; 107/107 instructions, shapes 100% alike
+FUN_10e8_8cc8:FUN_10f7_f25e   # via FUN_10e8_8be5; 29/29 instructions, shapes 100% alike
+FUN_10e8_8d02:FUN_10f7_f298   # via FUN_10e8_8be5; 18/18 instructions, shapes 100% alike
+FUN_10e8_8d24:FUN_10f7_f2ba   # via FUN_10e8_8b9c; 20/20 instructions, shapes 100% alike
+FUN_10e8_8d44:FUN_10f7_f2da   # via FUN_10e8_8d24; 53/53 instructions, shapes 100% alike
+FUN_10e8_8db2:FUN_10f7_f348   # via FUN_10e8_8d44; 39/39 instructions, shapes 100% alike
+FUN_10e8_9538:FUN_10f7_fbb6   # via FUN_10e8_7eec; 23/23 instructions, shapes 100% alike
+thunk_FUN_10e8_6455:thunk_FUN_10f7_d251   # via FUN_10e8_5371; 21/21 instructions, shapes 100% alike

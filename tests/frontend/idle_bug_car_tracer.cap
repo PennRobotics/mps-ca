@@ -1,0 +1,42 @@
+# BUG from GAME: a car tracer (half the time); the time runs out (the player is slow: --polls 300) (30 idle polls before each key)
+# Recorded from the original BUG.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,right,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,x,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,x,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,x,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,x,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,x,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,x,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,x,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,x,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter
+# seed: 15152
+# state: 12
+# env: game_watch_trace.cap
+# polls: 300
+000 e1fbe671 poll
+001 5d602f8f poll
+002 ad9c74c8 poll
+003 210777ce poll
+004 fce018e1 poll
+005 c0a46c0e poll
+006 7a0020dd poll
+007 c4111fcb poll
+008 c4111fcb poll
+009 c4111fcb poll
+010 c4111fcb poll
+011 c4111fcb poll
+012 c4111fcb poll
+013 c4111fcb poll
+014 c4111fcb poll
+015 c4111fcb poll
+016 c4111fcb poll
+017 c4111fcb poll
+018 c4111fcb poll
+019 c4111fcb poll
+020 c4111fcb poll
+021 c4111fcb poll
+022 c4111fcb poll
+023 c4111fcb poll
+024 c4111fcb poll
+025 c4111fcb poll
+026 c4111fcb poll
+027 c4111fcb poll
+028 c4111fcb poll
+029 c4111fcb poll
+030 c4111fcb poll
+031 c4111fcb poll
+032 c245d8c3 end: exit 1
+block 27e0fd13

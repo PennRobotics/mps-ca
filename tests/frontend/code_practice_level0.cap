@@ -1,0 +1,18 @@
+# CODE practice, level 0: the commonest letter given; keys it ignores, a guess cleared, Esc
+# Recorded from the original CODE.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: A,e,i,w,9,w,o,esc
+# seed: 15152
+# state: 15
+# env: practice_code_level0.cap
+# kbhit: 3
+000 aa16593c kbhit
+001 2b107382 kbhit
+002 e8ac8175 kbhit
+003 d972659f kbhit
+004 d977a681 kbhit
+005 0c2bea8d kbhit
+006 1850c330 kbhit
+007 5171e0a3 kbhit
+008 5171e0a3 end: exit 1
+block f5a2043f

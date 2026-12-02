@@ -1,0 +1,30 @@
+# BUG from GAME: a car tracer installed (four swaps)
+# Recorded from the original BUG.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: left,up,up,enter,right,right,right,down,down,enter,left,down,down,enter,left,up,up,enter,enter,enter
+# seed: 15152
+# state: 12
+# sound: A
+# env: game_watch_trace.cap
+000 3215be02 poll
+001 c82d41dc poll
+002 74acb3a5 poll
+003 db2e4670 poll
+004 0623cfe2 poll
+005 e38a0947 poll
+006 3b3bc24c poll
+007 153ed289 poll
+008 1a3b2d21 poll
+009 b8d3d0f1 poll
+010 d98fe19d poll
+011 d05ecca8 poll
+012 cfc8bc2b poll
+013 ecb46c9f poll
+014 6d021007 poll
+015 8b0153d7 poll
+016 22970c16 poll
+017 9a7409d7 poll
+018 cada0a25 poll
+019 19674cce end: exit 1
+block 482f9b79
+sound 371229a9

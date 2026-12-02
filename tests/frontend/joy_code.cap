@@ -1,0 +1,34 @@
+# CODE practice with the joystick on: Alt-Q's dialog by the stick and buttons, Alt-J there
+# Recorded from the original CODE.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: A,e,alt-q,js,jc,idle,jn,jc,idle,jb1,jb1u,idle,alt-q,alt-j,idle,alt-j,idle,jb2,jb2u,idle,i,w,esc
+# seed: 15152
+# state: 15
+# joy: 1
+# env: joy_practice_code.cap
+# kbhit: 3
+000 4d377499 kbhit
+001 cc315e27 kbhit
+002 0f8dacd0 kbhit
+003 77cd447e kbhit
+004 77c88760 kbhit
+005 a294cb6c kbhit
+006 b6efe2d1 kbhit
+007 5e0f37bb kbhit
+008 38f3947f kbhit
+009 395bb309 kbhit
+010 2d3a8f98 kbhit
+011 ac3ca526 kbhit
+012 6f8057d1 kbhit
+013 fad6b61b poll
+014 fad6b61b poll
+015 fad6b61b poll
+016 fad6b61b poll
+017 fad6b61b poll
+018 fad6b61b poll
+019 eaf52a0d kbhit
+020 af684cf0 kbhit
+021 78135af8 kbhit
+022 cd129ebc kbhit
+023 cd129ebc end: exit 1
+block 5b40b334

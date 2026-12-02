@@ -1,0 +1,14 @@
+# Load a game the original saved in DOSBox (MCGA, AdLib): Max 'A' in Washington, Jan 2
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,down,enter,enter,enter
+# seed: 15152
+# file: CV0.SVE data/dosbox_cv0.sve
+000 a0415af5 poll
+001 7b5484cb poll
+002 65f8cdf1 poll
+003 6f05b646 read
+004 2071b6d5 poll
+005 c1827909 end: exit 1
+block 37e5277f
+written CV0.SVE 1abae88b

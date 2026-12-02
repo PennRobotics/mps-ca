@@ -1,0 +1,65 @@
+# FINAL: the debrief of the case that catches the 26th MasterMind - the career, all 26 arrested, promotion, retirement, the end
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 9
+# env: game_last_mastermind.cap
+000 de0f63a4 poll
+001 dd568203 poll
+002 f43dd428 poll
+003 8345f4cd poll
+004 02f6cc9c poll
+005 21ab4c13 poll
+006 d9eecc15 poll
+007 b6aebfd7 poll
+008 e4c434fb poll
+009 4337dcb0 poll
+010 267384e0 poll
+011 53b911d2 poll
+012 33bf45f6 poll
+013 fb22add8 poll
+014 bb7e4091 poll
+015 0c27bb2d poll
+016 f62e00c3 poll
+017 e941d57c poll
+018 460085f4 poll
+019 01469421 poll
+020 0520fb11 poll
+021 15ce6468 poll
+022 99f002bd poll
+023 d8e38e32 poll
+024 db6ca796 poll
+025 f03b4146 poll
+026 5a26a0fa poll
+027 217b8182 poll
+028 6c6d5318 poll
+029 64fde062 poll
+030 6ff51a20 poll
+031 9925b355 poll
+032 34a5c045 poll
+033 707ea110 poll
+034 536fe9d5 poll
+035 027d8576 poll
+036 cec2fc20 poll
+037 cec2fc20 poll
+038 f868a60b poll
+039 1a67b11b poll
+040 9b447294 poll
+041 d31c6fe7 poll
+042 0920ac2f poll
+043 afae07da poll
+044 afae07da poll
+045 32021e4e poll
+046 32021e4e poll
+047 184bc493 poll
+048 6bed24dc poll
+049 64e2dc36 poll
+050 09a2dfb8 poll
+051 59cb4f47 poll
+052 d8e57fea poll
+053 d8e57fea poll
+054 87b9b368 poll
+055 6006ffcc poll
+056 6006ffcc end: exit 130
+block 929d5d84

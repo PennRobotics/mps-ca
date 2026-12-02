@@ -1,0 +1,12 @@
+# GAME: breaking into the building the suspect was followed to: the block TAC.EXE gets
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,down,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: chase_follow_home.cap
+000 c93a0f33 poll
+001 8c19f882 poll
+002 24342542 poll
+003 3e0288b3 end: exit 0
+block 812c2efc

@@ -1,0 +1,23 @@
+# Load a game saved between two cases: next briefing and case
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,down,enter,enter,down,down,down,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# save: CV1.SVE new_game_maxine.cap between
+000 a0415af5 poll
+001 7b5484cb poll
+002 65f8cdf1 poll
+003 6f05b646 read
+004 d1c4b09f poll
+005 1edd9fef poll
+006 9832bcb9 poll
+007 6682de58 poll
+008 de0f63a4 poll
+009 67cb54c3 poll
+010 8063d697 poll
+011 787b21e2 poll
+012 56842272 poll
+013 30438124 poll
+014 f4cbaa35 poll
+015 f4cbaa35 end: exit 1
+block 2177900d

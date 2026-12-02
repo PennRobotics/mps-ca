@@ -1,0 +1,66 @@
+# CODE practice, level 2: unused letters stand in for common ones; wrong guess, F1, decoded (back to FINAL)
+# Recorded from the original CODE.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: a,b,f1,t,e,p,r,o,t,y,a,z,s,q,i,x,o,j,n,i,e,c,l,w,o,s,n,k,h,h,f,e,i,d,y,l,g,a,b,u,v,n,d,m,c,g,u,v,k,f,m,b,w,r,p,enter
+# seed: 15152
+# state: 15
+# env: practice_code_level2.cap
+# kbhit: 3
+000 01e27748 kbhit
+001 80e45df6 kbhit
+002 c6acf990 kbhit
+003 8348305a kbhit
+004 054dce22 kbhit
+005 13908854 kbhit
+006 67bc1bfe kbhit
+007 7eb986c2 kbhit
+008 d93ee925 kbhit
+009 a1071144 kbhit
+010 1490eba6 kbhit
+011 73e36513 kbhit
+012 27357c1d kbhit
+013 455ec86d kbhit
+014 455b0b73 kbhit
+015 e9a953fb kbhit
+016 4cb7bd3c kbhit
+017 d8d5f53a kbhit
+018 7f529add kbhit
+019 e573a180 kbhit
+020 cf2daa2b kbhit
+021 4c5a6ee8 kbhit
+022 b2749d4f kbhit
+023 67db0e42 kbhit
+024 c76c0f90 kbhit
+025 838a32f6 kbhit
+026 4e1e5319 kbhit
+027 9c6ed163 kbhit
+028 a17a760a kbhit
+029 cac67231 kbhit
+030 e098799a kbhit
+031 830c75c2 kbhit
+032 7d228665 kbhit
+033 2d331a63 kbhit
+034 ab36e41b kbhit
+035 d7b3fc02 kbhit
+036 79a19f63 kbhit
+037 71d43368 kbhit
+038 4cc09401 kbhit
+039 27f68c1c kbhit
+040 926176fe kbhit
+041 f1cfb319 kbhit
+042 a519aa17 kbhit
+043 55b0a1eb poll
+044 55b0a1eb poll
+045 55b0a1eb poll
+046 55b0a1eb poll
+047 55b0a1eb poll
+048 55b0a1eb poll
+049 55b0a1eb poll
+050 55b0a1eb poll
+051 55b0a1eb poll
+052 55b0a1eb poll
+053 55b0a1eb poll
+054 55b0a1eb poll
+055 55b0a1eb poll
+056 55b0a1eb end: exit 1
+block 4b419d5f

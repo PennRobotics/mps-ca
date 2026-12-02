@@ -1,0 +1,26 @@
+# GAME: the Data Section - Review Clues, a participant's clues
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,down,enter,enter,esc
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap
+000 f6854255 poll
+001 8b856cdc poll
+002 19c6ee3d poll
+003 3759678d poll
+004 10407d54 poll
+005 69217efe poll
+006 51512093 poll
+007 51512093 poll
+008 b463dbf8 poll
+009 91875ccc poll
+010 efacbb2a poll
+011 eaee71dc poll
+012 3c201729 poll
+013 a7d81d91 poll
+014 c8b5df41 poll
+015 6b488868 poll
+016 c8b5df41 poll
+017 aaa55159 end: keys used up (poll)
+block 4dc95c51

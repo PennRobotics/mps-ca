@@ -1,0 +1,9 @@
+build/
+*.png
+dosbox-capture/
+dos/MSC51/
+dos/*.OBJ
+dos/*.EXE
+dos/*.MAP
+__pycache__/
+*.pyc

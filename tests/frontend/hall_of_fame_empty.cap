@@ -1,0 +1,19 @@
+# Hall of Fame without FAME.DTA, the time-off scene for an empty entry, Alt-Q Yes
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,down,down,down,enter,3,x,x,x,alt-q,down,enter
+# seed: 15152
+000 a0415af5 poll
+001 7b5484cb poll
+002 65f8cdf1 poll
+003 0df11f97 poll
+004 e7189036 poll
+005 373a840a poll
+006 23487283 poll
+007 431ca653 poll
+008 5af05fa9 poll
+009 5af05fa9 poll
+010 0f34a0b5 poll
+011 820fc8be poll
+012 4de89ac0 end: exit 0
+block f7958a3d

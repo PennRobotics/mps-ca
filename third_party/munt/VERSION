@@ -1,0 +1,1 @@
+libmt32emu 2.8.6 (tag libmt32emu_2_8_6, commit 91d2205eb8f2591d177b257b92e2c75f830508de) from https://github.com/munt/munt, directory mt32emu; src/config.h is written for this build (static, C API), the rest is unmodified; src/test and src/mt32emu.pc.in left out

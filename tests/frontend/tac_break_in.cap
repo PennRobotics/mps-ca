@@ -1,0 +1,44 @@
+# TAC after GAME's break-in: the computer (the password, a search), searching, leaving
+# Recorded from the original TAC.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: esc,enter,6,6,3,f4,d,e,t,o,n,a,t,o,r,enter,r,o,m,e,enter,space,enter,f1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+# seed: 15152
+# state: 1
+# sound: A
+# env: game_break_in.cap
+000 280e5cd9 read
+001 3e7b14ac poll
+002 9aaa3188 poll
+003 35babc8f poll
+004 99d3fa97 poll
+005 684122c8 poll
+006 25c756ed poll
+007 e10f6b16 poll
+008 ababebe1 poll
+009 c0a5bd30 poll
+010 b4b2dae4 poll
+011 71a99d05 poll
+012 7741cc08 poll
+013 f47182c0 poll
+014 7f897c9a poll
+015 1f82d359 poll
+016 edd4e727 poll
+017 db9bc46b poll
+018 65cd9f05 poll
+019 e7da4296 poll
+020 36b3135f poll
+021 2de07842 poll
+022 684122c8 poll
+023 54173bd3 poll
+024 49d1ac4d poll
+025 e55455a4 poll
+026 48879f22 poll
+027 93dfa358 poll
+028 05e5381b poll
+029 bf58d002 poll
+030 9ac32399 poll
+031 a713371a poll
+032 d034ab18 poll
+033 d034ab18 end: exit 1
+block f8a47b9c
+sound baee7d32

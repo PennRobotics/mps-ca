@@ -1,0 +1,42 @@
+# CHASE from GAME (state 3): following the suspect's car with both cars, the autopilot and the tracker
+# Recorded from the original CHASE.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,down,enter,=,=,up,right,f10,space,=,left,down,-,=,up,left,f10,right,up,space,f10,left,down,right,up,left,up,right,esc,enter
+# seed: 15152
+# state: 3
+# sound: A
+# env: game_follow_car.cap
+# polls: 20
+000 3e817806 poll
+001 3a0957b3 poll
+002 973d92a8 poll
+003 b1e2a116 poll
+004 5eeec1ac poll
+005 ccd33774 poll
+006 0667274d poll
+007 63590089 poll
+008 eb15624f poll
+009 6c61a1ad poll
+010 e98f7a15 poll
+011 a8425b4c poll
+012 5d8f7a2e poll
+013 2cf813b0 poll
+014 9e4c257f poll
+015 32863079 poll
+016 1e57cd85 poll
+017 7207f9c5 poll
+018 2a19f0fb poll
+019 6cdc61ab poll
+020 07f11cca poll
+021 0583175c poll
+022 a379bfc1 poll
+023 628eec0c poll
+024 2c020b5f poll
+025 ceb3d03d poll
+026 2d3e22f2 poll
+027 29c9672f poll
+028 65e952cc poll
+029 a990e66b poll
+030 a990e66b end: exit 1
+block 8360422a
+sound 0c6302a5

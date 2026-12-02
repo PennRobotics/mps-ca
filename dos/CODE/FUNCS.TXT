@@ -1,0 +1,57 @@
+# CODE.EXE: the functions of _TEXT in link order: _TEXT offset, bytes (with the 90h pad the
+# compiler adds to a module of odd size), name. F<offset>.ASM is the assembly of each,
+# C<offset>.C its C version once you write one. Rename with:
+#   python3 tools/decomp/dc.py rename CODE OLD NEW
+001A   330  main
+0164    25  c_0164
+017D    23  c_017d_sound
+0194    31  f_0519
+01B3     1  c_01b3
+01B4     1  c_01b4
+01B5     1  c_01b5
+01B6   311  c_01b6_setup
+02ED  1280  c_02ed_start
+07ED   118  c_07ed_hint
+0863   102  c_0863_clear
+08C9   206  c_08c9_flicker
+0997   131  c_0997_blink
+0A1A   513  c_0a1a_turn
+0C1B   329  c_0c1b_redraw
+0D64   138  c_0d64_decoded
+0DEE   160  c_0dee_clock
+0E8E  1231  f_8f74_dialog
+135D   945  f_9443_dialog_draw
+170E    88  f_97f4_box
+1766    89  f_984c_frame
+17BF   193  f_98a5_advisor
+1880    82  f_9966_keep_dialog
+18D2   305  f_99b8_get_key
+1A03    41  f_9ae9
+1A2C    51  f_9b12
+1A5F   125  f_9b45_joystick_menu
+1ADC   124  f_9bc2_direction
+1B58    34  f_9c3e_button
+1B7A   306  f_aaa0_disk_check
+1CAC     1  c_1cac
+1CAD     1  c_1cad
+1CAE     2  c_1cae
+1CB0    22  f_bed0
+1CC6    22  f_bee6
+1CDC    22  f_befc
+1CF2    40  f_bf12
+1D1A    38  f_bf3a
+1D40    56  f_bf60
+1D78    56  f_bf98
+1DB0    72  f_bfd0
+1DF8    32  f_c018_line
+1E18    33  f_c038_text
+1E39    41  f_c059_text_transparent
+1E62    56  f_c082_delay
+1E9A    30  f_c0ba
+1EB8    28  f_c0d8
+1ED4    42  f_c0f4_fill_xyxy
+1EFE    26  f_c11e
+1F18    26  f_c138
+1F32    23  c_1f32_seed
+1F49    25  f_c169_random
+1F62    30  f_c182_clamp

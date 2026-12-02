@@ -1,0 +1,34 @@
+# GAME: the Crypto Branch - a coded message for CODE.EXE (the shared block it gets)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,down,enter,enter,enter,esc,down,down,enter,esc,down,down,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap
+000 f6854255 poll
+001 8b856cdc poll
+002 19c6ee3d poll
+003 3759678d poll
+004 10407d54 poll
+005 69217efe poll
+006 51512093 poll
+007 51512093 poll
+008 b463dbf8 poll
+009 91875ccc poll
+010 efacbb2a poll
+011 52f78bd2 poll
+012 bdd0a1c3 poll
+013 df79afe8 poll
+014 eb088060 poll
+015 5b4e7419 poll
+016 ee3df40c poll
+017 15802013 poll
+018 1ff10a44 poll
+019 60f4ff63 poll
+020 ddafcf9b poll
+021 7a02b872 poll
+022 55ad9003 poll
+023 77166ce0 poll
+024 6bc438da poll
+025 ac7b3728 end: exit 0
+block 6a87940c

@@ -1,0 +1,35 @@
+# AdLib: the sound requests of the intro, Hall of Fame scenes and menus
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,down,down,down,enter,1,x,2,x,3,x,4,x,5,x,q,x,down,down,enter,enter,esc,alt-q,down,enter
+# seed: 15152
+# sound: A
+# file: FAME.DTA data/fame_test.dta
+000 a0415af5 poll
+001 7b5484cb poll
+002 65f8cdf1 poll
+003 0df11f97 poll
+004 e7189036 poll
+005 a82f01f5 poll
+006 97c4e48d poll
+007 18185ef4 poll
+008 7e666218 poll
+009 dd679a2a poll
+010 1d7cd56c poll
+011 a5b3e05d poll
+012 8f779c14 poll
+013 e01285dd poll
+014 883b4378 poll
+015 0b3a70bf poll
+016 aa3d3121 poll
+017 aa3d3121 poll
+018 b491781b poll
+019 dc98aa7d poll
+020 c19a0634 poll
+021 e2bf6ee4 poll
+022 3e766a5e poll
+023 6bb29542 poll
+024 e689fd49 poll
+025 296eaf37 end: exit 0
+block c76f81b5
+sound 040fab51

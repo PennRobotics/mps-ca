@@ -1,0 +1,45 @@
+# GAME: watching the MI6 office, tracing a car (the block BUG.EXE gets)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,down,enter,enter,enter,esc,down,down,enter,esc,down,down,down,enter,down,down,down,enter,down,down,down,enter,enter,down,down,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap
+000 f6854255 poll
+001 8b856cdc poll
+002 19c6ee3d poll
+003 3759678d poll
+004 10407d54 poll
+005 69217efe poll
+006 51512093 poll
+007 51512093 poll
+008 b463dbf8 poll
+009 91875ccc poll
+010 efacbb2a poll
+011 52f78bd2 poll
+012 bdd0a1c3 poll
+013 df79afe8 poll
+014 eb088060 poll
+015 5b4e7419 poll
+016 ee3df40c poll
+017 15802013 poll
+018 1ff10a44 poll
+019 60f4ff63 poll
+020 ddafcf9b poll
+021 7a02b872 poll
+022 90a73444 poll
+023 bec45ded poll
+024 3f53ee02 poll
+025 f6b821cb poll
+026 3a1385c8 poll
+027 c21fe7ca poll
+028 bb36a1eb poll
+029 131b7c2b poll
+030 19f9ef3c poll
+031 51668176 poll
+032 9501da91 poll
+033 ce29dbe6 poll
+034 3a1a48bc poll
+035 5ac3a87b poll
+036 9518ec23 end: exit 0
+block 35221a04

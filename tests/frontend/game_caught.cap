@@ -1,0 +1,72 @@
+# GAME after TAC with Max caught: the surrender, no exchange, days in a cell, the escape (animations at 224,0)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter
+# seed: 15152
+# state: 0
+# env: tac_break_in.cap +8=00ff
+000 6a1e868b poll
+001 836b173f poll
+002 836b173f poll
+003 836b173f poll
+004 836b173f poll
+005 836b173f poll
+006 943d2e23 poll
+007 943d2e23 poll
+008 943d2e23 poll
+009 766fbd33 poll
+010 766fbd33 poll
+011 ec9d8779 poll
+012 ec9d8779 poll
+013 766fbd33 poll
+014 766fbd33 poll
+015 766fbd33 poll
+016 766fbd33 poll
+017 3df0f0d8 poll
+018 3df0f0d8 poll
+019 3df0f0d8 poll
+020 3df0f0d8 poll
+021 498ad6a0 poll
+022 2bf5e585 poll
+023 f68be38c poll
+024 7f1e57d9 poll
+025 5077f8d2 poll
+026 947c7c5c poll
+027 afd83fc1 poll
+028 364db80b poll
+029 751affb4 poll
+030 ed66e772 poll
+031 2eb6f8f9 poll
+032 66bc8215 poll
+033 70e13459 poll
+034 abffd82b poll
+035 9f3f8325 poll
+036 bb58086d poll
+037 3c6ee694 poll
+038 d4d6d606 poll
+039 7d171201 poll
+040 7b8b99a7 poll
+041 cd1b98a2 poll
+042 3676307d poll
+043 0661c77c poll
+044 0661c77c poll
+045 0661c77c poll
+046 0661c77c poll
+047 e08e8546 poll
+048 e08e8546 poll
+049 e08e8546 poll
+050 e08e8546 poll
+051 e08e8546 poll
+052 0661c77c poll
+053 0661c77c poll
+054 0661c77c poll
+055 0661c77c poll
+056 0661c77c poll
+057 0661c77c poll
+058 0661c77c poll
+059 e08e8546 poll
+060 e08e8546 poll
+061 e08e8546 poll
+062 e08e8546 poll
+063 f93dad7d end: exit 0
+block 9ef6d744

@@ -1,0 +1,41 @@
+# A session played in DOSBox 0.74-3 (MCGA, AdLib, keyboard only; cycles fixed
+# 6000) on 20 Nov 2026: a new game (Maxine "Ann", National Threat, combat
+# twice, driving), the briefing, GAME's clues, the CIA, Washington's menu, the
+# Mossad active cell, a break-in by door 1, Alt-P in the lounge, Esc, a
+# step west, out again by the same door, back at the building. Screenshots
+# with Ctrl+F5; the seeds found from the wall clock (time() & 0x7FFF, the DOS
+# clock + 8 h): FINAL 25815, GAME 25925, TAC any (the visit drew no random
+# number that showed). The recorded checks named below play the same keys
+# under the emulator (the pauses between DOSBox's key presses as idle polls;
+# TAC with one poll per key so the keys reach the movement, not the flush
+# after it, as the presses did), and these captures of theirs have the CRC-32
+# (8-bit RGB rows) of the DOSBox screenshot: the original in DOSBox, the
+# original under the emulator and the port draw these screens alike.
+# tests/static/dosbox_points.py checks the list (make check).
+# Not equal (animation phase, not drawing): the main menu's face, the chief
+# while he talks.
+#
+# check                     capture  crc       screen
+dosbox_final.cap            002      07778569  Max or Maxine
+dosbox_final.cap            008      19626b0b  code name, difficulty
+dosbox_final.cap            010      c34fa18d  preparation for field work
+dosbox_final.cap            011      8253fae1  combat good
+dosbox_final.cap            012      5c945175  combat excellent
+dosbox_final.cap            014      bf5c5309  driving good
+dosbox_final.cap            017      6279847a  the briefing
+dosbox_final.cap            024      f4cbaa35  you're cleared
+dosbox_game.cap             000      972039e1  clue 1
+dosbox_game.cap             031      9cbc7daf  clue 2
+dosbox_game.cap             062      070eb12d  clue 3
+dosbox_game.cap             093      19b8385d  clue 4
+dosbox_game.cap             124      bf6f5fe6  clue 5
+dosbox_game.cap             155      4c53c840  clue 6
+dosbox_game.cap             233      5f4b7f77  the CIA building
+dosbox_game.cap             251      d1fb09c0  Washington's menu
+dosbox_game.cap             296      2e40e567  the Mossad active cell
+dosbox_tac.cap              001      0d27440d  equipment and the building's plan
+dosbox_tac.cap              031      c1cfc3b1  which door?
+dosbox_tac.cap              117      cac64204  the lounge, paused at 05:00:27
+dosbox_tac.cap              204      cc262ebd  a minute in, 05:01:09, Max turned west
+dosbox_tac.cap              318      c3581fa5  out again at 05:02:06
+dosbox_game_after.cap       003      cd6e3c32  back at the building, 07:30 AM

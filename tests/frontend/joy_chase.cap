@@ -1,0 +1,45 @@
+# CHASE practice with the joystick on: its dialogs by the stick and buttons, Alt-J there
+# Recorded from the original CHASE.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: jb1,jb1u,idle,enter,=,=,up,idle,idle,alt-q,js,jc,idle,jn,jc,idle,jb1,jb1u,idle,idle,alt-q,alt-j,idle,alt-j,idle,jb2,jb2u,idle,idle,esc,jb1,jb1u,idle,enter
+# seed: 15152
+# state: 14
+# joy: 1
+# env: joy_practice_chase.cap
+# polls: 20
+000 3e817806 poll
+001 3e817806 poll
+002 3e817806 poll
+003 3e817806 poll
+004 3a0957b3 poll
+005 3a0957b3 poll
+006 3a0957b3 poll
+007 3a0957b3 poll
+008 3a0957b3 poll
+009 3a0957b3 poll
+010 3a0957b3 poll
+011 3a0957b3 poll
+012 3a0957b3 poll
+013 3a0957b3 poll
+014 3a0957b3 poll
+015 3a0957b3 poll
+016 3a0957b3 poll
+017 3a0957b3 poll
+018 3a0957b3 poll
+019 3a0957b3 poll
+020 3a0957b3 poll
+021 3a0957b3 poll
+022 3a0957b3 poll
+023 3a0957b3 poll
+024 3a0957b3 poll
+025 3a0957b3 poll
+026 3a0957b3 poll
+027 3a0957b3 poll
+028 3a0957b3 poll
+029 3a0957b3 poll
+030 3a0957b3 poll
+031 3a0957b3 poll
+032 3a0957b3 poll
+033 3a0957b3 poll
+034 786ecffe end: keys used up (poll)
+block cfc5419b

@@ -1,0 +1,14 @@
+# GAME after BUG: the car tracer leads to a new building
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: bug_car_tracer_installed.cap
+000 b0e79f05 poll
+001 b0e79f05 poll
+002 f7e915f2 poll
+003 9e1dd1be poll
+004 5e618459 poll
+005 5e618459 end: exit 0
+block 67aedf38

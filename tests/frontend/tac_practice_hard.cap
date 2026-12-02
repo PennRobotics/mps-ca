@@ -1,0 +1,58 @@
+# TAC in combat practice at difficulty 3: more guards, LEVEL 3
+# Recorded from the original TAC.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: right,enter,down,enter,down,enter,esc,enter,6,6,6,6,6,6,6,6,6,6,6,6,space,space,5,2,2,2,2,f5,space,4,4,4,4,4,4,up,up,space,space,8,8,8,8,9,9,9,9,space
+# seed: 4242
+# state: 13
+# env: practice_tac_hard.cap
+# polls: 10
+000 727990d7 read
+001 6771828c read
+002 e2d0242a read
+003 c610e975 read
+004 81eb2f71 read
+005 67132084 read
+006 b4b647ce read
+007 196ee999 poll
+008 ccaad6c2 poll
+009 20a6a093 poll
+010 e2886cca poll
+011 3008b56f poll
+012 0b8ab334 poll
+013 bedfa8b2 poll
+014 855daee9 poll
+015 b25f3566 poll
+016 89dd333d poll
+017 4d4c8663 poll
+018 76ce8038 poll
+019 910fba88 poll
+020 902867a1 poll
+021 cb9fcdb8 poll
+022 8facd887 poll
+023 39875b9b poll
+024 f182bed1 poll
+025 965d8890 poll
+026 977a55b9 poll
+027 d2277a57 poll
+028 d300a77e poll
+029 c107bd0e poll
+030 04a15d30 poll
+031 f37ca352 poll
+032 63c1c3dd poll
+033 df9fa952 poll
+034 2093771e poll
+035 57438db5 poll
+036 6897adf6 poll
+037 fd5e1a82 poll
+038 a42b9d35 poll
+039 72893dd2 poll
+040 2d59c66d poll
+041 19131503 poll
+042 61fd8244 poll
+043 c3f8a0a6 poll
+044 bf75a01b poll
+045 93a99137 poll
+046 73af5a29 poll
+047 05fa6157 poll
+048 921fd244 end: keys used up (poll)
+block 4533cb5f

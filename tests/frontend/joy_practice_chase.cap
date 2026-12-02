@@ -1,0 +1,38 @@
+# FINAL with the joystick, to driving practice
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,jnw,jb1,jb1u,jc,jse,jb1,jb1u,jc,idle,idle,idle,idle,idle,idle,jb1,idle,idle,jb1u,idle,idle,idle,idle,down,down,enter,down,enter,down,enter
+# seed: 15152
+# joy: 1
+000 cef05fc5 poll
+001 d62b7344 poll
+002 d62b7344 poll
+003 d62b7344 poll
+004 d62b7344 poll
+005 d62b7344 poll
+006 d62b7344 poll
+007 d62b7344 poll
+008 d62b7344 poll
+009 a0415af5 poll
+010 9849ed24 poll
+011 cae537f2 poll
+012 8b1b97a9 poll
+013 ad5b6533 poll
+014 996a46ce poll
+015 a2952958 poll
+016 a2952958 poll
+017 9b3cedde poll
+018 78218431 poll
+019 78218431 poll
+020 78218431 poll
+021 78218431 poll
+022 78218431 poll
+023 78218431 poll
+024 668dcd0b poll
+025 0e841f6d poll
+026 e783eb4b poll
+027 75dd45d1 poll
+028 e2bf6ee4 poll
+029 c0e154c5 poll
+030 c1701dbb end: exit 1
+block aeb279e5

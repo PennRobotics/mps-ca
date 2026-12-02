@@ -1,0 +1,26 @@
+# GAME after BUG's wiretap: back at the building; a second wiretap (30 idle polls before each key)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter
+# seed: 15152
+# state: 0
+# env: bug_wiretap.cap
+000 6fe7efd9 poll
+001 cbf6b60c poll
+002 cbf6b60c poll
+003 fc8b3645 poll
+004 1067d42d poll
+005 deeb2fe3 poll
+006 1ab62c99 poll
+007 27bac504 poll
+008 e272ed7e poll
+009 d1833f07 poll
+010 f6550b8c poll
+011 936ded4a poll
+012 b377515c poll
+013 6e67acf4 poll
+014 f1f65d29 poll
+015 c4339723 poll
+016 5e618459 poll
+017 5e618459 end: exit 0
+block c88f1100

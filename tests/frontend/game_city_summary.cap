@@ -1,0 +1,66 @@
+# GAME: Check Data from the airport - City Summaries (Amman)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,down,enter,enter,enter,esc,down,down,enter,esc,down,down,down,enter,enter,down,down,down,down,down,down,down,down,down,down,down,down,down,down,down,down,down,enter,down,down,down,down,down,down,enter,enter,enter,esc,down,enter,enter,esc,esc
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap
+000 f6854255 poll
+001 8b856cdc poll
+002 19c6ee3d poll
+003 3759678d poll
+004 10407d54 poll
+005 69217efe poll
+006 51512093 poll
+007 51512093 poll
+008 b463dbf8 poll
+009 91875ccc poll
+010 efacbb2a poll
+011 52f78bd2 poll
+012 bdd0a1c3 poll
+013 df79afe8 poll
+014 eb088060 poll
+015 5b4e7419 poll
+016 ee3df40c poll
+017 15802013 poll
+018 1ff10a44 poll
+019 60f4ff63 poll
+020 ddafcf9b poll
+021 7a02b872 poll
+022 90a73444 poll
+023 bec45ded poll
+024 6a1ed776 poll
+025 fef14e73 poll
+026 d9f5c897 poll
+027 97f29d05 poll
+028 aeaecdf4 poll
+029 01e5867c poll
+030 41fedc6c poll
+031 b3cd0ec6 poll
+032 5e3ae812 poll
+033 c3606441 poll
+034 4a33e443 poll
+035 09507255 poll
+036 adc284ac poll
+037 4133c915 poll
+038 5a36b8b8 poll
+039 ee8067df poll
+040 ed0aeb87 poll
+041 421b375c poll
+042 db39fad6 poll
+043 db39fad6 poll
+044 655e9deb poll
+045 d492abd0 poll
+046 0b0b1185 poll
+047 e9eef500 poll
+048 590f0692 poll
+049 09b2c068 poll
+050 94da7986 poll
+051 e3328005 poll
+052 e3328005 poll
+053 e3328005 poll
+054 09b2c068 poll
+055 94da7986 poll
+056 e3328005 poll
+057 e3328005 end: keys used up (poll)
+block 4dc95c51

@@ -1,0 +1,28 @@
+# Load: Esc at the drive prompt, an empty slot, then a game in a case (back to GAME.EXE)
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,down,enter,esc,down,enter,enter,enter,down,enter,a,c,enter,down,down,down,down,down,down,enter
+# seed: 15152
+# save: CV2.SVE new_game_maxine.cap
+000 a0415af5 poll
+001 7b5484cb poll
+002 65f8cdf1 poll
+003 6f05b646 read
+004 650e51e0 poll
+005 7ba218da poll
+006 6f05b646 read
+007 b7897a6d poll
+008 30cec795 poll
+009 2e628eaf poll
+010 6f05b646 read
+011 5dd845db read
+012 6f05b646 read
+013 b7897a6d poll
+014 7890551d poll
+015 fe7f764b poll
+016 70b658ff poll
+017 e024be0b poll
+018 6eb834a9 poll
+019 dec52d2e poll
+020 70642e8f end: exit 1
+block cfb50cee

@@ -1,0 +1,42 @@
+# CHASE practice with a game controller (the port's; the original never read the joystick there): the D-pad turns at the next corner, R1 a gear up, L1 down, the top button autopilot, the left one the other car, the bottom one arrests (F1), Start pauses
+# The original's screens from chase_practice.cap, with a game controller's buttons for
+# keys (tests/port/from_keys.py): pad-r1 for =, pad-up for up, pad-right for right, pad-north for f10, pad-west for space, pad-left for left, pad-down for down, pad-l1 for -, pad-south for a, pad-start for alt-p.
+# Recorded from the original CHASE.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,pad-r1,pad-r1,pad-up,pad-right,pad-north,pad-west,pad-r1,pad-left,pad-down,pad-l1,d,f,pad-r1,pad-up,pad-left,s,e,pad-south,pad-start,pad-west,alt-s,alt-s,pad-right,pad-up,esc,enter
+# seed: 15152
+# state: 14
+# sound: A
+# env: ../frontend/practice_chase.cap
+# polls: 20
+000 3e817806 poll
+001 3a0957b3 poll
+002 786ecffe poll
+003 ad936d22 poll
+004 dc091a36 poll
+005 e8abee18 poll
+006 126a19b2 poll
+007 eb662a00 poll
+008 8f892001 poll
+009 ea645cbc poll
+010 7e1f77fd poll
+011 fc26d07c poll
+012 6cf78330 poll
+013 d0cf8a25 poll
+014 acb1682f poll
+015 9a4cf287 poll
+016 1a7f72c4 poll
+017 1b1c5dc3 poll
+018 ddcc4390 poll
+019 484f635b poll
+020 fac5867b poll
+021 fac5867b read
+022 7aa4ab4f poll
+023 61ecca5c poll
+024 901fbe49 poll
+025 ab8680d1 poll
+026 1f9f3e0d poll
+027 c3ae5296 poll
+028 c3ae5296 end: exit 1
+block 68e009ca
+sound ce705419

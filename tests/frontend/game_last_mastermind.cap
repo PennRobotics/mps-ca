@@ -1,0 +1,46 @@
+# GAME: a case with 25 MasterMinds caught before and this case's under arrest (block changed: DS:807C bits, the MasterMind's site alert -1), slept through to its end
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,down,enter,enter,enter,esc,down,down,enter,esc,down,down,down,enter,down,enter,down,down,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap +68a=fffe +68c=03ff +1066=ffff
+000 f6854255 poll
+001 8b856cdc poll
+002 19c6ee3d poll
+003 3759678d poll
+004 10407d54 poll
+005 69217efe poll
+006 51512093 poll
+007 51512093 poll
+008 b463dbf8 poll
+009 91875ccc poll
+010 efacbb2a poll
+011 52f78bd2 poll
+012 bdd0a1c3 poll
+013 df79afe8 poll
+014 eb088060 poll
+015 5b4e7419 poll
+016 ee3df40c poll
+017 15802013 poll
+018 1ff10a44 poll
+019 60f4ff63 poll
+020 ddafcf9b poll
+021 7a02b872 poll
+022 90a73444 poll
+023 bec45ded poll
+024 3f53ee02 poll
+025 76db9ad7 poll
+026 a4c1ea62 poll
+027 b59fb0ea poll
+028 498ad6a0 poll
+029 9f0ff225 poll
+030 498ad6a0 poll
+031 7d6427ca poll
+032 4d941f69 poll
+033 9f0ff225 poll
+034 498ad6a0 poll
+035 7d6427ca poll
+036 4d941f69 poll
+037 5439a1b6 end: exit 180
+block 72e63b53

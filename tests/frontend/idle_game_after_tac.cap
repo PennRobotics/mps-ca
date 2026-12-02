@@ -1,0 +1,26 @@
+# GAME after TAC: back from the building (the computer's findings) (30 idle polls before each key)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter
+# seed: 15152
+# state: 0
+# env: tac_break_in.cap
+000 6a1e868b poll
+001 edf73766 poll
+002 edf73766 poll
+003 2561108d poll
+004 d39b2b1b poll
+005 fe9a1e04 poll
+006 542ee1c1 poll
+007 895d6330 poll
+008 db743a06 poll
+009 9215a565 poll
+010 66c73659 poll
+011 6d629f3b poll
+012 dd22c69d poll
+013 e8ba4dcd poll
+014 de15ee31 poll
+015 6417cbbf poll
+016 97905639 poll
+017 97905639 end: exit 0
+block 11d57442

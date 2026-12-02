@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covert Action save editor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <strong class="brand">Covert Action saves</strong>
+  <button id="b-open" title="Open a saved game">Open…</button>
+  <button id="b-save" title="Download the edited save" disabled>Save</button>
+  <span class="sep"></span>
+  <button id="b-compare" title="The fields that differ from another save" disabled>Compare…</button>
+  <span class="sep"></span>
+  <button id="b-faces" title="Choose files from the game's folder: FACES.PIC and FACESF.PIC (faces), FINAL.EXE, GAME.EXE, TEXT.DTA and CLUES.TXT (the game's words)">Game files…</button>
+  <span id="viewtoggle" role="radiogroup" aria-label="How faces look">
+    <label title="As in the dossiers: a grey photo"><input type="radio" name="view" value="photo" checked> File photo</label>
+    <label title="As when watching a building (with animations off)"><input type="radio" name="view" value="watch"> Watch building</label>
+  </span>
+  <span class="grow"></span>
+  <button id="b-help">Help</button>
+</header>
+
+<main id="main" hidden>
+  <nav id="tree" tabindex="0" aria-label="Sections"></nav>
+  <section id="right">
+    <div id="toolbar"></div>
+    <div id="tablewrap" tabindex="0"><table id="table"></table></div>
+    <div id="bottom">
+      <div id="facebox"></div>
+      <div id="help"></div>
+    </div>
+  </section>
+</main>
+
+<div id="welcome">
+  <div id="drop">
+    <h1>Covert Action save editor</h1>
+    <p>Open a saved game of Covert Action (1990, release 447.01): <code>CV0.SVE</code> to <code>CV3.SVE</code> in the
+      game's folder. Choose it, or drop it on this page.</p>
+    <p><button id="w-open" class="big">Open a saved game…</button></p>
+    <p>Everything stays on your computer: the page reads and edits the file here in your browser, and Save
+      downloads the edited copy. Put it back in the game's folder under the same name.</p>
+    <p>To see the people's faces and the game's own words, choose <b>Game files…</b> and pick from the game's
+      folder <code>FACES.PIC</code> and <code>FACESF.PIC</code> (faces), and <code>FINAL.EXE</code>,
+      <code>GAME.EXE</code>, <code>TEXT.DTA</code> and <code>CLUES.TXT</code> (the timeline and the clues as the
+      game words them). Once is enough: this browser remembers them.</p>
+  </div>
+</div>
+
+<footer id="status">No saved game open.</footer>
+
+<input type="file" id="f-open" accept=".sve,.SVE" hidden>
+<input type="file" id="f-compare" accept=".sve,.SVE" hidden>
+<input type="file" id="f-faces" accept=".pic,.PIC,.exe,.EXE,.dta,.DTA,.txt,.TXT" multiple hidden>
+
+<dialog id="dlg">
+  <form method="dialog" id="dlgform">
+    <h2 id="dlg-title"></h2>
+    <p id="dlg-doc"></p>
+    <div id="dlg-body"></div>
+    <p id="dlg-error" role="alert"></p>
+    <div id="dlg-buttons"></div>
+  </form>
+</dialog>
+
+<script src="format.js"></script>
+<script src="model.js"></script>
+<script src="faces.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

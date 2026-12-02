@@ -1,0 +1,139 @@
+###########################################################################
+#  Covert Action (1990), the DOS programs: description file for Microsoft
+#  MAKE 4.07, the MAKE of Microsoft C 5.1. See README.md.
+#
+#  In DOS or DOSBox, with C 5.1 and MASM 5.10 on PATH and INCLUDE, LIB set:
+#      make MAKEFILE              build what is out of date
+#      make /n MAKEFILE           only show the commands
+#      make OPT=/Od MAKEFILE      other options for every C module
+#  From Linux: python3 tools/dosbuild.py make MSCDIR (builds in build/dos)
+#
+#  MAKE 4.07 works through the blocks from top to bottom, so each object
+#  comes before the programs that link it. A block whose source file is
+#  missing is skipped without a word (LINK then names the missing object).
+#  It has no "-" or "@" command prefixes and no targets on the command
+#  line; macros go before the file name.
+###########################################################################
+
+# Small model: near code and data, DS = SS = DGROUP (64 KB, 2 KB of it
+# stack). The MicroProse library segment (MPSLIB), the shared block, DOS
+# memory blocks and a few buffers are reached through far pointers or far
+# calls. No stack probes (/Gs). No default library in the objects (/Zl):
+# LINK takes SLIBCR and LIBH from the .LNK files, through LIB.
+CFLAGS=/c /AS /Gs /Zl /W3
+OPT=
+AFLAGS=/ML /T
+
+.c.obj:
+	cl $(CFLAGS) $(OPT) $*.c
+
+.asm.obj:
+	masm $(AFLAGS) $*.asm;
+
+# --------------------------------------------------- shared by the programs
+# MPSLIB: the program-side half of the MicroProse library: far code with
+# the driver jump table and its dispatcher, the critical-error handler,
+# lines and fills. COMMON: the C library the six game programs share
+# (dialogs, keys and joystick, the animation player, pictures).
+
+MPSLIB.OBJ: MPSLIB.ASM
+
+COMMON.OBJ: COMMON.C COVERT.H
+
+# --------------------------------------------------- COVERT.EXE, the launcher
+COVERT.OBJ: COVERT.C COVERT.H
+
+COVERT.EXE: COVERT.OBJ MPSLIB.OBJ COVERT.LNK
+	link @COVERT.LNK
+
+# --------------------------------------------------- INTRO.EXE (not ported)
+INTRO.OBJ: INTRO.C COVERT.H
+
+INTRO.EXE: INTRO.OBJ MPSLIB.OBJ INTRO.LNK
+	link @INTRO.LNK
+
+# --------------------------------------------------- FINAL.EXE
+FINAL.OBJ: FINAL.C COVERT.H FINAL.H
+
+CASE.OBJ: CASE.C COVERT.H FINAL.H
+
+CREATE.OBJ: CREATE.C COVERT.H FINAL.H
+
+DEBRIEF.OBJ: DEBRIEF.C COVERT.H FINAL.H
+
+DOSSIER.OBJ: DOSSIER.C COVERT.H FINAL.H
+
+FAME.OBJ: FAME.C COVERT.H FINAL.H
+
+LOAD.OBJ: LOAD.C COVERT.H FINAL.H
+
+FINAL.EXE: MPSLIB.OBJ FINAL.OBJ CASE.OBJ CREATE.OBJ DEBRIEF.OBJ \
+	DOSSIER.OBJ FAME.OBJ LOAD.OBJ COMMON.OBJ FINAL.LNK
+	link @FINAL.LNK
+
+# --------------------------------------------------- GAME.EXE
+GAME.OBJ: GAME.C COVERT.H GAME.H
+
+CIA.OBJ: CIA.C COVERT.H GAME.H
+
+CITY.OBJ: CITY.C COVERT.H GAME.H
+
+CLUE.OBJ: CLUE.C COVERT.H GAME.H
+
+CRYPTO.OBJ: CRYPTO.C COVERT.H GAME.H
+
+FIELD.OBJ: FIELD.C COVERT.H GAME.H
+
+PLAN.OBJ: PLAN.C COVERT.H GAME.H
+
+REPORT.OBJ: REPORT.C COVERT.H GAME.H
+
+REVIEW.OBJ: REVIEW.C COVERT.H GAME.H
+
+SUMMARY.OBJ: SUMMARY.C COVERT.H GAME.H
+
+TIME.OBJ: TIME.C COVERT.H GAME.H
+
+TRAVEL.OBJ: TRAVEL.C COVERT.H GAME.H
+
+WORLD.OBJ: WORLD.C COVERT.H GAME.H
+
+GAME.EXE: MPSLIB.OBJ GAME.OBJ CIA.OBJ CITY.OBJ CLUE.OBJ CRYPTO.OBJ \
+	FIELD.OBJ PLAN.OBJ REPORT.OBJ REVIEW.OBJ SUMMARY.OBJ TIME.OBJ \
+	TRAVEL.OBJ WORLD.OBJ COMMON.OBJ GAME.LNK
+	link @GAME.LNK
+
+# --------------------------------------------------- TAC.EXE
+TAC.OBJ: TAC.C COVERT.H TAC.H
+
+ACTIONS.OBJ: ACTIONS.C COVERT.H TAC.H
+
+GUARDS.OBJ: GUARDS.C COVERT.H TAC.H
+
+MAP.OBJ: MAP.C COVERT.H TAC.H
+
+PLAY.OBJ: PLAY.C COVERT.H TAC.H
+
+VIEW.OBJ: VIEW.C COVERT.H TAC.H
+
+TAC.EXE: MPSLIB.OBJ TAC.OBJ ACTIONS.OBJ GUARDS.OBJ MAP.OBJ PLAY.OBJ \
+	VIEW.OBJ COMMON.OBJ TAC.LNK
+	link @TAC.LNK
+
+# --------------------------------------------------- CHASE.EXE
+CHASE.OBJ: CHASE.C COVERT.H CHASE.H
+
+CHASE.EXE: MPSLIB.OBJ CHASE.OBJ COMMON.OBJ CHASE.LNK
+	link @CHASE.LNK
+
+# --------------------------------------------------- CODE.EXE
+CODE.OBJ: CODE.C COVERT.H CODE.H
+
+CODE.EXE: MPSLIB.OBJ CODE.OBJ COMMON.OBJ CODE.LNK
+	link @CODE.LNK
+
+# --------------------------------------------------- BUG.EXE
+BUG.OBJ: BUG.C COVERT.H BUG.H
+
+BUG.EXE: MPSLIB.OBJ BUG.OBJ COMMON.OBJ BUG.LNK
+	link @BUG.LNK

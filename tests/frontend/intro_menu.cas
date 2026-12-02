@@ -1,0 +1,37 @@
+# FINAL.EXE front end: boot, intro, main menu, practice menus, quit.
+# Checked against the original running in DOSBox 0.74-3 (cycles fixed 6000,
+# VGA, AdLib, keyboard). Run (make check does this):
+#   covert GAMEDIR --virtual-clock --sound A --adlib-timing --script intro_menu.cas
+# "expect" compares the whole screen (8-bit RGB rows) with the CRC-32 of a
+# screenshot of the original at the same point. Times are milliseconds of
+# the virtual clock, which only runs while the game waits.
+700   expect 2324b54d labs-splash
+3279  expect 9eaaf575 title2-a
+7369  expect b3c4735f title2-b
+9488  expect e35d7e5c title2-c
+28657 expect bf8f01d9 credits
+29844 expect 91875ccc credits-end
+31000 expect 650e51e0 menu
+31500 key down
+32000 expect 7ba218da menu-load
+32500 key down
+33000 expect 13abcabc menu-practice
+33500 key down
+34000 expect f942451d menu-hof
+34500 key down
+35000 expect f942451d menu-hof-bottom
+35500 key up
+36000 expect 13abcabc menu-practice-2
+36500 key enter
+38000 expect 56229874 difficulty
+38500 key enter
+40500 expect e2bf6ee4 skills
+41000 key down
+42000 expect c0e154c5 skills-driving
+42500 key esc
+44000 expect 3e766a5e menu-on-training
+44500 key alt-q
+46000 expect 6bb29542 quit-no
+46500 key down
+47500 expect e689fd49 quit-yes
+48000 key enter

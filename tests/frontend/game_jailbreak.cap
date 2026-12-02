@@ -1,0 +1,50 @@
+# GAME: a jailbreak the enemy planned (DS:1454 set in the block) on coming back to the city: WARNING.PAN, then TAC's jail
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter
+# seed: 15152
+# state: 0
+# env: tac_break_in.cap +7=0000 +42=0016
+000 44832d9a poll
+001 ec378e94 poll
+002 ec378e94 poll
+003 769b09fb poll
+004 03b4a280 poll
+005 f31d1e23 poll
+006 7af1da76 poll
+007 25955306 poll
+008 78d494ef poll
+009 cdd3e079 poll
+010 ecb146c0 poll
+011 f26c77ba poll
+012 0b47bea2 poll
+013 c4086387 poll
+014 18ca2e83 poll
+015 87789205 poll
+016 46d03ada poll
+017 d64abce4 poll
+018 a3cbe312 poll
+019 b0647ba2 poll
+020 24da3de1 poll
+021 f4652665 poll
+022 72bb0830 poll
+023 def3ed59 poll
+024 37c01471 poll
+025 11ccc9d2 poll
+026 9e47b3ab poll
+027 327bd9b5 poll
+028 b401462c poll
+029 56d6118b poll
+030 dec992ac poll
+031 3a41bb52 poll
+032 8edee5d8 poll
+033 e4c742c2 poll
+034 4bef3b3a poll
+035 f92b2ec9 poll
+036 1bb7ed71 poll
+037 b9d41114 poll
+038 8112d34f poll
+039 5228bd4c poll
+040 3901c708 poll
+041 60ec38c2 end: exit 0
+block ff245825

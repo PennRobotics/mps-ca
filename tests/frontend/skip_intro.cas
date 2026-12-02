@@ -1,0 +1,28 @@
+# A key during TITLE2 stops it (once 3 frames have run), skips CREDITS and
+# is then flushed by the menu; "No" in the quit dialog acts like Esc.
+# Same reference setup as intro_menu.cas.
+8350  key space
+9500  expect b92d7d66 menu-on-title2
+10000 key down
+10500 key down
+11000 key enter
+12500 expect 65890a8b difficulty
+13000 key down
+14000 expect f7d7a411 difficulty-national
+14500 key enter
+16000 expect e2bf6ee4 skills
+16500 key down
+17500 expect c0e154c5 skills-driving
+18000 key esc
+19500 expect 3e766a5e menu-on-training
+20000 key alt-q
+21500 expect 6bb29542 quit-no
+22000 key down
+23000 expect e689fd49 quit-yes
+23500 key up
+24000 key enter
+# "No" returned -1 to the main menu, which starts a new character; quit there
+25500 expect 07778569 new-character
+26000 key alt-q
+27000 key down
+27500 key enter

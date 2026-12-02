@@ -1,0 +1,42 @@
+# GAME after BUG: the car tracer leads to a new building (30 idle polls before each key)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter
+# seed: 15152
+# state: 0
+# env: bug_car_tracer_installed.cap
+000 b0e79f05 poll
+001 b0e79f05 poll
+002 b0e79f05 poll
+003 b0e79f05 poll
+004 b0e79f05 poll
+005 b0e79f05 poll
+006 b0e79f05 poll
+007 b0e79f05 poll
+008 b0e79f05 poll
+009 b0e79f05 poll
+010 b0e79f05 poll
+011 b0e79f05 poll
+012 b0e79f05 poll
+013 b0e79f05 poll
+014 b0e79f05 poll
+015 b0e79f05 poll
+016 f7e915f2 poll
+017 9e1dd1be poll
+018 568bf655 poll
+019 a071cdc3 poll
+020 8d70f8dc poll
+021 27c40719 poll
+022 fab785e8 poll
+023 a89edcde poll
+024 e1ff43bd poll
+025 152dd081 poll
+026 1e8879e3 poll
+027 aec82045 poll
+028 9b50ab15 poll
+029 adff08e9 poll
+030 17fd2d67 poll
+031 7425675b poll
+032 5e618459 poll
+033 5e618459 end: exit 0
+block 67aedf38

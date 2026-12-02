@@ -1,0 +1,30 @@
+# Regional Conflict, skill points by Esc
+# Captured from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,enter,enter,enter,down,down,enter,down,down,down,enter,enter,enter,esc,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 21014
+000 a0415af5 poll
+001 7b5484cb poll
+002 07778569 poll
+003 ec7e6c70 poll
+004 f6020b83 poll
+005 e8468101 poll
+006 1454496d poll
+007 c34fa18d poll
+008 8130bd98 poll
+009 cdb053ac poll
+010 d8ec120d poll
+011 cb4508f7 poll
+012 f89077c7 poll
+013 3c5c2868 poll
+014 de0f63a4 poll
+015 780aa61e poll
+016 4a3d1fff poll
+017 18c0f983 poll
+018 6c3dd56f poll
+019 787b21e2 poll
+020 3da5a91b poll
+021 30438124 poll
+022 f4cbaa35 poll
+023 f4cbaa35 end: exit 1
+block 2b623f9f

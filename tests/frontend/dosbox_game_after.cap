@@ -1,0 +1,39 @@
+# GAME after the DOSBox session's break-in: back at the building, 07:30 AM (equal to DOSBox's screen)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle
+# seed: 26346
+# state: 0
+# env: dosbox_tac.cap
+000 5c6a72ba poll
+001 369b9fcf poll
+002 369b9fcf poll
+003 cd6e3c32 poll
+004 fcd87897 poll
+005 1a9a2edf poll
+006 082ec89e poll
+007 9dc65263 poll
+008 24e378fa poll
+009 d0e9736e poll
+010 ee5b9573 poll
+011 ace932cf poll
+012 5aa61238 poll
+013 60c0fda0 poll
+014 1a644beb poll
+015 f9bf8404 poll
+016 831b324f poll
+017 831b324f poll
+018 b955ef4b poll
+019 c3f15900 poll
+020 1a644beb poll
+021 1a644beb poll
+022 3f630ee1 poll
+023 3f630ee1 poll
+024 37eb8437 poll
+025 37eb8437 poll
+026 ca70c1ce poll
+027 b7591fc9 poll
+028 cf0acd6d poll
+029 ab16cc5b poll
+030 29c7e026 end: keys used up (poll)
+block 9a988871

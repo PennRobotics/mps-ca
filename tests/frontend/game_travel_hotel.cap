@@ -1,0 +1,42 @@
+# GAME: the airport - a flight to Amman, the travel menu again, Your Hotel
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,down,enter,enter,enter,esc,down,down,enter,esc,down,down,down,enter,enter,down,enter,enter,enter,down,enter,enter,down,enter
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap
+000 f6854255 poll
+001 8b856cdc poll
+002 19c6ee3d poll
+003 3759678d poll
+004 10407d54 poll
+005 69217efe poll
+006 51512093 poll
+007 51512093 poll
+008 b463dbf8 poll
+009 91875ccc poll
+010 efacbb2a poll
+011 52f78bd2 poll
+012 bdd0a1c3 poll
+013 df79afe8 poll
+014 eb088060 poll
+015 5b4e7419 poll
+016 ee3df40c poll
+017 15802013 poll
+018 1ff10a44 poll
+019 60f4ff63 poll
+020 ddafcf9b poll
+021 7a02b872 poll
+022 90a73444 poll
+023 bec45ded poll
+024 6a1ed776 poll
+025 fef14e73 poll
+026 7f0c7324 poll
+027 7f0c7324 poll
+028 f1b6778b poll
+029 391378ae poll
+030 e12d431c poll
+031 e12d431c poll
+032 60baf0f3 poll
+033 76db9ad7 end: keys used up (poll)
+block 4dc95c51

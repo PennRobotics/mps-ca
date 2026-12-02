@@ -1,0 +1,42 @@
+# BUG practice with a game controller's buttons for keys (the port's): Start pauses, the right button is done (Esc)
+# The original's screens from bug_practice.cap, with a game controller's buttons for
+# keys (tests/port/from_keys.py): pad-east for esc, pad-start for alt-p.
+# Recorded from the original BUG.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: right,enter,up,enter,left,left,enter,down,down,enter,pad-start,space,alt-s,alt-s,alt-q,enter,home,enter,pgdn,enter,end,enter,pgup,enter,right,right,right,enter,pad-east
+# seed: 15152
+# state: 16
+# sound: A
+# env: ../frontend/practice_bug.cap
+000 0614b3ee poll
+001 1b602652 poll
+002 75d6a60e poll
+003 c342f859 poll
+004 82c7b4e3 poll
+005 3c708fef poll
+006 365e2280 poll
+007 470b1d00 poll
+008 66112289 poll
+009 27ee2202 poll
+010 8cc87bc5 poll
+011 852f5a31 read
+012 f8d41c6e poll
+013 8cc87bc5 poll
+014 f8d41c6e poll
+015 04872793 poll
+016 54a5beab poll
+017 9cf64e3d poll
+018 ab2acf50 poll
+019 d8f3c888 poll
+020 1ea4cb03 poll
+021 a09a4f02 poll
+022 b2bcb4fc poll
+023 0c8230fd poll
+024 d5406634 poll
+025 d7c155da poll
+026 8aa7df64 poll
+027 ed8e6f55 poll
+028 5c104d88 poll
+029 8e5083b8 end: exit 1
+block 96bfee5c
+sound ff984e84

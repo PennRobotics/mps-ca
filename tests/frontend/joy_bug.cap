@@ -1,0 +1,51 @@
+# BUG practice with the joystick: the cursor by the stick, the button swaps, Alt-J
+# Recorded from the original BUG.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: je,jc,idle,jb1,jb1u,idle,js,jc,idle,jb1,jb1u,idle,jw,jc,idle,jsw,jc,idle,jb1,jb1u,idle,jn,jc,jne,jc,idle,jb1,jb1u,idle,idle,alt-j,idle,alt-j,idle,jse,jc,jb1,jb1u,idle,idle,esc
+# seed: 15152
+# state: 16
+# joy: 1
+# env: joy_practice_bug.cap
+000 0614b3ee poll
+001 723b14b2 poll
+002 1c8d94ee poll
+003 723b14b2 poll
+004 c76ba143 joy
+005 5aec0cd0 poll
+006 345a8c8c poll
+007 5aec0cd0 poll
+008 345a8c8c poll
+009 5fcc99e3 poll
+010 61e495c1 joy
+011 fc633852 poll
+012 92d5b80e poll
+013 fc633852 poll
+014 5f5a3198 poll
+015 31ecb1c4 poll
+016 5f5a3198 poll
+017 31ecb1c4 poll
+018 557f3a4b poll
+019 6b573669 joy
+020 f6d09bfa poll
+021 98661ba6 poll
+022 f6d09bfa poll
+023 8899a294 poll
+024 e62f22c8 poll
+025 8899a294 poll
+026 e62f22c8 poll
+027 006aeb84 joy
+028 9ded4617 poll
+029 f35bc64b poll
+030 9ded4617 poll
+031 f35bc64b poll
+032 80f710bd poll
+033 ee4190e1 poll
+034 80f710bd poll
+035 ee4190e1 poll
+036 a8e1036f poll
+037 96c90f4d joy
+038 0b4ea2de poll
+039 65f82282 poll
+040 0b4ea2de poll
+041 caf985f5 end: exit 1
+block 905641d8

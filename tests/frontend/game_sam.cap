@@ -1,0 +1,37 @@
+# GAME: the Intelligence Section - Check with Sam, a Local Scan
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,down,enter,enter,enter,esc,down,down,enter,down,down,down,down,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap
+000 f6854255 poll
+001 8b856cdc poll
+002 19c6ee3d poll
+003 3759678d poll
+004 10407d54 poll
+005 69217efe poll
+006 51512093 poll
+007 51512093 poll
+008 b463dbf8 poll
+009 91875ccc poll
+010 efacbb2a poll
+011 52f78bd2 poll
+012 bdd0a1c3 poll
+013 df79afe8 poll
+014 eb088060 poll
+015 5b4e7419 poll
+016 ee3df40c poll
+017 15802013 poll
+018 1ff10a44 poll
+019 3cbe3d27 poll
+020 70828505 poll
+021 aba1c801 poll
+022 6b0df993 poll
+023 92247e8b poll
+024 fc99f4e0 poll
+025 46c00b33 poll
+026 4166cdfe poll
+027 1ff10a44 poll
+028 1b0220ed end: keys used up (poll)
+block 4dc95c51

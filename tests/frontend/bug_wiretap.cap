@@ -1,0 +1,28 @@
+# BUG from GAME: a wiretap (level 2); one swap taps two phones: the clues the tap gives (GAME's clue code), Esc
+# Recorded from the original BUG.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: left,up,up,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,esc,esc
+# seed: 15152
+# state: 4
+# sound: A
+# env: game_wiretap.cap
+000 c0d1ed55 poll
+001 3ae9128b poll
+002 8668e0f2 poll
+003 29ea1527 poll
+004 c6413701 poll
+005 0296b51a poll
+006 36519754 poll
+007 36519754 poll
+008 2630126b poll
+009 29ee8406 poll
+010 29ee8406 poll
+011 dccb0559 poll
+012 821432e0 poll
+013 100e486e poll
+014 bdf5b572 poll
+015 4f16e4cc poll
+016 24614290 poll
+017 75d90038 end: exit 1
+block 223da77b
+sound d063b7a9

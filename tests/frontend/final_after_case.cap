@@ -1,0 +1,66 @@
+# FINAL: after a case (slept through) - chronology, efficiency report, the plot, time off, Hall of Fame, career, Continue, the next case
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 9
+# env: game_sleep_through.cap
+000 de0f63a4 poll
+001 dd568203 poll
+002 f43dd428 poll
+003 8345f4cd poll
+004 02f6cc9c poll
+005 21ab4c13 poll
+006 d9eecc15 poll
+007 b6aebfd7 poll
+008 e4c434fb poll
+009 4337dcb0 poll
+010 267384e0 poll
+011 53b911d2 poll
+012 33bf45f6 poll
+013 fb22add8 poll
+014 bb7e4091 poll
+015 0c27bb2d poll
+016 f62e00c3 poll
+017 e941d57c poll
+018 6b26a938 poll
+019 2326bb9e poll
+020 823ef187 poll
+021 d20252bd poll
+022 c237c685 poll
+023 2c9098a0 poll
+024 54db0fb1 poll
+025 154c6abc poll
+026 d8e38e32 poll
+027 db6ca796 poll
+028 f03b4146 poll
+029 5a26a0fa poll
+030 217b8182 poll
+031 6c6d5318 poll
+032 561ccd06 poll
+033 c3c552a1 poll
+034 3515fbd4 poll
+035 989588c4 poll
+036 dc4ee991 poll
+037 5d985877 poll
+038 09548ae1 poll
+039 2190c145 poll
+040 2190c145 poll
+041 e1c86ca8 poll
+042 4049726b poll
+043 0de957b5 poll
+044 36e58c3f poll
+045 36e58c3f poll
+046 8cbf4b00 poll
+047 0fb9bb20 poll
+048 9dbe7e89 poll
+049 9dbe7e89 poll
+050 de0f63a4 poll
+051 1e14c3b7 poll
+052 6a3c8b46 poll
+053 3813e1fc poll
+054 787b21e2 poll
+055 30438124 poll
+056 34841f69 poll
+057 34841f69 end: exit 1
+block 17a8b176

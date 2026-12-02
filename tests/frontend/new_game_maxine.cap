@@ -1,0 +1,32 @@
+# Maxine, National Threat, case generation and face check
+# Captured from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: space,enter,down,enter,A,n,n,enter,down,enter,enter,enter,down,enter,down,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 752
+000 a0415af5 poll
+001 7b5484cb poll
+002 07778569 poll
+003 642a687a poll
+004 c399828a poll
+005 b62074da poll
+006 909d60d5 poll
+007 031e0cf8 poll
+008 19626b0b poll
+009 0726e189 poll
+010 c34fa18d poll
+011 8253fae1 poll
+012 5c945175 poll
+013 1eeb4d60 poll
+014 bf5c5309 poll
+015 f3dcbd3d poll
+016 de0f63a4 poll
+017 7262cb1e poll
+018 0dfffc0b poll
+019 4273aa65 poll
+020 8063d697 poll
+021 787b21e2 poll
+022 64864cda poll
+023 30438124 poll
+024 f4cbaa35 poll
+025 f4cbaa35 end: exit 1
+block 44d25bc2

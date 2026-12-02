@@ -1,0 +1,41 @@
+# FINAL: after a case with no crime of weight 5 (the crime log emptied): "Prevented crime", what interrogations told of the MasterMind, the dossier
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 9
+# env: game_sleep_through.cap +46=0000
+000 de0f63a4 poll
+001 dd568203 poll
+002 d8e38e32 poll
+003 db6ca796 poll
+004 f03b4146 poll
+005 5a26a0fa poll
+006 217b8182 poll
+007 6c6d5318 poll
+008 561ccd06 poll
+009 4be434b4 poll
+010 096f947c poll
+011 7dbc15ce poll
+012 7dbc15ce poll
+013 f868a60b poll
+014 1a67b11b poll
+015 9b447294 poll
+016 46f26b1d poll
+017 9ccea8d5 poll
+018 4a41e111 poll
+019 a5970ddd poll
+020 a5970ddd poll
+021 28482f1c poll
+022 557350c8 poll
+023 557350c8 poll
+024 a8f14dee poll
+025 c28c3cde poll
+026 de0f63a4 poll
+027 67cb54c3 poll
+028 3813e1fc poll
+029 787b21e2 poll
+030 30438124 poll
+031 34841f69 poll
+032 34841f69 end: exit 1
+block 44d96730

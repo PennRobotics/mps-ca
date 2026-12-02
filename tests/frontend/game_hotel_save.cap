@@ -1,0 +1,45 @@
+# GAME: Your Hotel - Save Game into slot 0 (the saved game it writes)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter,enter,enter,down,enter,enter,enter,esc,down,down,enter,esc,down,down,down,enter,down,enter,down,down,down,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap
+000 f6854255 poll
+001 8b856cdc poll
+002 19c6ee3d poll
+003 3759678d poll
+004 10407d54 poll
+005 69217efe poll
+006 51512093 poll
+007 51512093 poll
+008 b463dbf8 poll
+009 91875ccc poll
+010 efacbb2a poll
+011 52f78bd2 poll
+012 bdd0a1c3 poll
+013 df79afe8 poll
+014 eb088060 poll
+015 5b4e7419 poll
+016 ee3df40c poll
+017 15802013 poll
+018 1ff10a44 poll
+019 60f4ff63 poll
+020 ddafcf9b poll
+021 7a02b872 poll
+022 90a73444 poll
+023 bec45ded poll
+024 3f53ee02 poll
+025 76db9ad7 poll
+026 a4c1ea62 poll
+027 b59fb0ea poll
+028 a3256c5b poll
+029 8f039425 read
+030 e3298d0c poll
+031 ea8142cf poll
+032 ea8142cf poll
+033 76db9ad7 poll
+034 bec45ded poll
+035 6a1ed776 end: keys used up (poll)
+block 5a97b280
+written CV0.SVE df2b903b

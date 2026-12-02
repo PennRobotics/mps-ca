@@ -1,0 +1,57 @@
+# GAME: a new case: the first report on the teletype, Esc while it types
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,esc,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter,idle,idle,idle,enter
+# seed: 15152
+# state: 0
+# env: new_game_maxine.cap
+000 f6854255 poll
+001 94fa7170 poll
+002 49847779 poll
+003 c011c32c poll
+004 51da270c poll
+005 4368a489 poll
+006 9cc8f3e8 poll
+007 60bab93a poll
+008 6db60bcf poll
+009 022dbc3e poll
+010 7ec697d3 poll
+011 15f3124e poll
+012 346d5dfe poll
+013 b032be90 poll
+014 61bd92c1 poll
+015 33a2cb42 poll
+016 c8103dc3 poll
+017 53c9f138 poll
+018 24398098 poll
+019 22a50b3e poll
+020 b366dd67 poll
+021 7d998669 poll
+022 5de2411b poll
+023 6087c8a7 poll
+024 3ab5d7a3 poll
+025 36c4c583 poll
+026 1bcc6964 poll
+027 916a9fc8 poll
+028 2ac2004b poll
+029 6035026e poll
+030 ec4b3c0d poll
+031 8b856cdc poll
+032 8b856cdc poll
+033 8b856cdc poll
+034 8b856cdc poll
+035 8b856cdc poll
+036 8b856cdc poll
+037 8b856cdc poll
+038 8b856cdc poll
+039 8b856cdc poll
+040 8b856cdc poll
+041 8b856cdc poll
+042 8b856cdc poll
+043 8b856cdc poll
+044 19c6ee3d poll
+045 19c6ee3d poll
+046 19c6ee3d poll
+047 19c6ee3d poll
+048 3759678d end: keys used up (poll)
+block 44d25bc2

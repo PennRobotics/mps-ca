@@ -1,0 +1,20 @@
+# Back from a practice mission (state 17): the menu, Hall of Fame, Alt-Q Yes
+# Recorded from the original FINAL.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: down,down,down,enter,3,x,q,x,alt-q,down,enter
+# seed: 15152
+# state: 17
+# env: practice_code.cap
+000 650e51e0 poll
+001 7ba218da poll
+002 13abcabc poll
+003 f942451d poll
+004 373a840a poll
+005 23487283 poll
+006 431ca653 poll
+007 5af05fa9 poll
+008 5af05fa9 poll
+009 0f34a0b5 poll
+010 820fc8be poll
+011 4de89ac0 end: exit 0
+block ee6e7967

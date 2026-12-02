@@ -1,0 +1,17 @@
+# GAME after CODE: the decoded message, the clues it adds
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: enter,enter,enter,enter,enter,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: code_decoded.cap
+000 ec81b7ba poll
+001 60f4ff63 poll
+002 60f4ff63 poll
+003 f86a3bee poll
+004 5f5b8f31 poll
+005 a7d81d91 poll
+006 870afe51 poll
+007 a7d81d91 poll
+008 e8cd747e end: keys used up (poll)
+block 74083efd

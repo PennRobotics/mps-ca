@@ -1,0 +1,20 @@
+# BUG practice, level 3: locked tiles; Alt-Q Yes quits the game
+# Recorded from the original BUG.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: right,enter,down,enter,left,enter,up,up,enter,pgdn,enter,alt-q,down,enter
+# seed: 15152
+# state: 16
+# sound: A
+# env: practice_bug_level3.cap
+000 a56707f0 poll
+001 5a96cc2d poll
+002 2f3246a8 poll
+003 25ee25ce poll
+004 b4a1c95e poll
+005 e2b6ec1d poll
+006 e0bc580b poll
+007 e0bc580b poll
+008 e0bc580b poll
+009 77d8fce9 end: exit 1
+block 0b430e07
+sound 00000000

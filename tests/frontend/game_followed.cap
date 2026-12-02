@@ -1,0 +1,75 @@
+# GAME: leaving a building whose guards are very nervous (the alert raised in the block): followed (FOLLOWED.PAN), then CHASE
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,down,down,down,down,enter,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,idle,enter
+# seed: 15152
+# state: 0
+# env: tac_break_in.cap +52=0080
+000 6a1e868b poll
+001 54dc403e poll
+002 54dc403e poll
+003 2d799d98 poll
+004 22337caa poll
+005 632d3573 poll
+006 c1589d6a poll
+007 ecc1fbcf poll
+008 2c48f853 poll
+009 f5f07a61 poll
+010 e97251e9 poll
+011 c16ab738 poll
+012 c88ef2a3 poll
+013 f2c7ba21 poll
+014 1eef1f3f poll
+015 fb83a461 poll
+016 8d4531e5 poll
+017 df770e0f poll
+018 87a3763d poll
+019 bed1edce poll
+020 5c85b5b8 poll
+021 03be2bec poll
+022 6c7fd9ab poll
+023 b48e4bc3 poll
+024 fe549055 poll
+025 67dcbd38 poll
+026 e4e25a87 poll
+027 b82aaaa2 poll
+028 736f9db9 poll
+029 82868466 poll
+030 49c3b37d poll
+031 de6d29a9 poll
+032 15281eb2 poll
+033 d4f41ae3 poll
+034 1fb12df8 poll
+035 634ff608 poll
+036 a80ac113 poll
+037 de6d29a9 poll
+038 15281eb2 poll
+039 d4f41ae3 poll
+040 1fb12df8 poll
+041 066a90c9 poll
+042 cd2fa7d2 poll
+043 de6d29a9 poll
+044 15281eb2 poll
+045 d4f41ae3 poll
+046 1fb12df8 poll
+047 634ff608 poll
+048 a80ac113 poll
+049 bb484f68 poll
+050 700d7873 poll
+051 d4f41ae3 poll
+052 1fb12df8 poll
+053 066a90c9 poll
+054 cd2fa7d2 poll
+055 2a28fb8c poll
+056 baad0d32 poll
+057 122263e8 poll
+058 f4018af3 poll
+059 5befcf8f poll
+060 446c7d29 poll
+061 3749c3c4 poll
+062 5fa07cb2 poll
+063 466db99f poll
+064 60622600 poll
+065 bb939617 poll
+066 e5e4a9df end: exit 0
+block eb02bf56

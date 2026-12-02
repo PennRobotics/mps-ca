@@ -1,0 +1,22 @@
+# GAME after loading the DOSBox save: the hotel, Save Game into slot 0 again (the file equals the one loaded but for DS:8090 bit 7)
+# Recorded from the original GAME.EXE running under tests/emu/dosrun.py
+# (validated against DOSBox). Replay: covert GAMEDIR --test THIS_FILE
+# keys: up,down,enter,down,down,down,enter,enter,down,enter,enter,enter
+# seed: 15152
+# state: 0
+# env: load_dosbox_save.cap
+000 1936b2b0 poll
+001 1936b2b0 poll
+002 37eacdd7 poll
+003 76db9ad7 poll
+004 a4c1ea62 poll
+005 b59fb0ea poll
+006 a3256c5b poll
+007 8f039425 read
+008 e3298d0c poll
+009 daf50b81 poll
+010 7cd6b96f poll
+011 7cd6b96f poll
+012 76db9ad7 end: keys used up (poll)
+block 7da03069
+written CV0.SVE 8c1fd1d4
